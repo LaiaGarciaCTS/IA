@@ -30,6 +30,7 @@ public class EnemyController : MonoBehaviour
     void Start()
     {
         currentState = States.Patrolling;
+        SetRandomPatrolPoint();
     }
 
     // Update is called once per frame
@@ -69,7 +70,7 @@ public class EnemyController : MonoBehaviour
 
     void SetRandomPatrolPoint()
     {
-        _patrolIndex = Random.Range(0, _patrolPoints.Lenght);
+        _patrolIndex = Random.Range(0, _patrolPoints.Length);
         _agent.SetDestination(_patrolPoints[_patrolIndex].position);
 
     }
