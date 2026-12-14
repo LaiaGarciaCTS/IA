@@ -106,6 +106,10 @@ public class EnemyController : MonoBehaviour
                 SetRandomSearchPoint(_playerLasPositionKnow, _searchRadius);
             }
         }
+        else
+        {
+            currentState = States.Patrolling;
+        }
     }
 
     void Attack()
